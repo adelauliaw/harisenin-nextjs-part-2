@@ -623,8 +623,8 @@ INSERT INTO posts
   title,
   slug,
   content,
-  created_at,
-  updated_at
+  createdAt,
+  updatedAt
 )
 VALUES
 (
